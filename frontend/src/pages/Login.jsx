@@ -32,8 +32,8 @@ export default function Login() {
     <div className="grid min-h-screen place-items-center bg-slate-900 p-4">
       <form onSubmit={enviar} className="w-full max-w-sm space-y-4 rounded-2xl bg-white p-8 shadow-xl" noValidate>
         <div className="flex flex-col items-center gap-2 pb-2">
-          <div className="grid h-14 w-14 place-items-center rounded-2xl bg-amber-400 text-2xl font-black text-slate-900">P</div>
-          <h1 className="text-xl font-bold text-slate-900">POS Papelería</h1>
+          <div className="grid h-14 w-14 place-items-center rounded-2xl bg-amber-400 text-2xl font-black text-slate-900">SM</div>
+          <h1 className="text-xl font-bold text-slate-900">SuperMixto</h1>
           <p className="text-sm text-slate-500">Inicia sesión para continuar</p>
         </div>
         {error && <Alert>{error}</Alert>}
